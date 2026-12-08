@@ -94,7 +94,7 @@ pluot_zarr = { version = "0.1.27", path = "crates/pluot_zarr" }
 pluot = { version = "0.1.27", path = "crates/pluot" }
 
 # WebGPU
-wgpu = { version = "30.0.0" }
+wgpu = { version = "31.0.1" }
 glam = { version = "0.34.1", features = ["encase-013"] }
 encase = { version = "0.13.0" }
 
